@@ -1,0 +1,41 @@
+S0E9|1970-01-01|Interview with Writers Part 1|tt0111958:0:9
+S0E10|1970-01-01|Tedfest 2007: A Very Ted Weekend|tt0111958:0:10
+S0E11|1970-01-01|Comedy Connections|tt0111958:0:11
+S0E12|1970-01-01|Comic Relief with Ted & Dougal|tt0111958:0:12
+S0E13|1970-01-01|Tedfest 2007: Two Tribes go to War|tt0111958:0:13
+S0E14|1970-01-01|Interview with Writers Part 2|tt0111958:0:14
+S0E17|1970-01-01|Fundraising with Father Dougal|tt0111958:0:17
+S1E1|1995-04-21|Good Luck, Father Ted|tt0111958:1:1
+S1E2|1995-04-28|Entertaining Father Stone|tt0111958:1:2
+S1E3|1995-05-05|The Passion of Saint Tibulus|tt0111958:1:3
+S1E4|1995-05-12|Competition Time|tt0111958:1:4
+S1E5|1995-05-19|And God Created Woman|tt0111958:1:5
+S1E6|1995-05-26|Grant Unto Him Eternal Rest|tt0111958:1:6
+S2E1|1996-03-08|Hell|tt0111958:2:1
+S2E2|1996-03-15|Think Fast, Father Ted|tt0111958:2:2
+S2E3|1996-03-21|Tentacles of Doom|tt0111958:2:3
+S0E8|1996-03-22|Ardal O'Hanlon Interview|tt0111958:0:8
+S2E4|1996-03-29|Old Grey Whistle Theft|tt0111958:2:4
+S2E5|1996-04-05|A Song for Europe|tt0111958:2:5
+S2E6|1996-04-12|The Plague|tt0111958:2:6
+S2E7|1996-04-19|Rock a Hula Ted|tt0111958:2:7
+S2E8|1996-04-26|Cigarettes and Alcohol and Rollerblading|tt0111958:2:8
+S2E9|1996-05-03|New Jack City|tt0111958:2:9
+S2E10|1996-05-10|Flight Into Terror|tt0111958:2:10
+S0E1|1996-12-24|A Christmassy Ted|tt0111958:0:1
+S0E2|1997-06-16|Father Ted Series 3 Trailers|tt0111958:0:2
+S0E7|1997-06-16|Hosting Comic Relief|tt0111958:0:7
+S3E1|1998-03-15|Are You Right There, Father Ted?|tt0111958:3:1
+S3E2|1998-03-20|Chirpy Burpy Cheap Sheep|tt0111958:3:2
+S3E3|1998-03-27|Speed 3|tt0111958:3:3
+S3E4|1998-04-03|The Mainland|tt0111958:3:4
+S3E5|1998-04-10|Escape from Victory|tt0111958:3:5
+S3E6|1998-04-17|Kicking Bishop Brennan up the Arse|tt0111958:3:6
+S3E7|1998-04-24|Night of the Nearly Dead|tt0111958:3:7
+S3E8|1998-05-01|Going to America|tt0111958:3:8
+S0E3|2011-01-01|The Father Ted Interviews|tt0111958:0:3
+S0E4|2011-01-01|A Tribute to Mrs Doyle|tt0111958:0:4
+S0E5|2011-01-01|Unintelligent Design|tt0111958:0:5
+S0E6|2011-01-01|Small, Far Away - The World of Father Ted|tt0111958:0:6
+S0E15|2011-01-01|Father Ted: Unintelligent Design|tt0111958:0:15
+S0E16|2011-01-01|Small, Far Away - The World of Father Ted|tt0111958:0:16
