@@ -83,7 +83,19 @@ for t in titles["specials"]:
     with open(f"dump/{slug(t['name'])}-{t['year']}.txt", "w") as df:
         for v in sorted(full.get("videos", []), key=lambda v: (v.get("released") or "")):
             df.write(f"S{v.get('season')}E{v.get('episode') or v.get('number')}|{(v.get('released') or '')[:10]}|{v.get('name') or v.get('title')}|{v.get('id')}\n")
-    eps = [v for v in full.get("videos", []) if festive(v)]
+    if t.get("episodes"):
+        wanted = {norm(x): x for x in t["episodes"]}
+        eps = [v for v in full.get("videos", []) if norm(v.get("name") or v.get("title")) in wanted]
+        found = {norm(v.get("name") or v.get("title")) for v in eps}
+        for k, x in wanted.items():
+            if k not in found:
+                report.append(f"MISSING in Cinemeta: {t['name']} - {x}")
+        for x in t.get("extra", []):
+            eps.append({"id": f"{m['id']}:{x['season']}:{x['episode']}", "name": x["title"],
+                        "season": x["season"], "episode": x["episode"],
+                        "released": x["released"] + "T00:00:00.000Z", "manual": True})
+    else:
+        eps = [v for v in full.get("videos", []) if festive(v)]
     eps.sort(key=lambda v: (v.get("released") or ""))
     label = full.get("name") or t["name"]
     if t["name"] == "Doctor Who":

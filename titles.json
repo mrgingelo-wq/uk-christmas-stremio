@@ -2,59 +2,232 @@
   "specials": [
     {
       "name": "Doctor Who",
-      "year": 2005
+      "year": 2005,
+      "episodes": [
+        "The Christmas Invasion",
+        "The Runaway Bride",
+        "Voyage of the Damned",
+        "The Next Doctor",
+        "The End of Time (1)",
+        "The End of Time (2)",
+        "A Christmas Carol",
+        "The Doctor, the Widow and the Wardrobe",
+        "The Snowmen",
+        "The Time of the Doctor",
+        "Last Christmas",
+        "The Husbands of River Song",
+        "The Return of Doctor Mysterio",
+        "Twice Upon a Time",
+        "Resolution",
+        "Revolution of the Daleks",
+        "Eve of the Daleks"
+      ]
     },
     {
       "name": "Doctor Who",
-      "year": 2023
+      "year": 2023,
+      "episodes": [
+        "The Church on Ruby Road",
+        "Joy to the World"
+      ]
     },
     {
       "name": "The Royle Family",
-      "year": 1998
+      "year": 1998,
+      "episodes": [
+        "Christmas with the Royle Family",
+        "The Royle Family at Christmas"
+      ],
+      "extra": [
+        {
+          "title": "The New Sofa",
+          "season": 0,
+          "episode": 4,
+          "released": "2008-12-25"
+        },
+        {
+          "title": "The Golden Egg Cup",
+          "season": 0,
+          "episode": 6,
+          "released": "2009-12-25"
+        },
+        {
+          "title": "Joe's Crackers",
+          "season": 0,
+          "episode": 9,
+          "released": "2010-12-25"
+        },
+        {
+          "title": "Barbara's Old Ring",
+          "season": 0,
+          "episode": 10,
+          "released": "2012-12-25"
+        }
+      ]
     },
     {
       "name": "Only Fools and Horses",
-      "year": 1981
+      "year": 1981,
+      "episodes": [
+        "Christmas Crackers",
+        "Christmas Trees",
+        "Diamonds Are for Heather",
+        "Thicker Than Water",
+        "To Hull and Back",
+        "A Royal Flush",
+        "The Frog's Legacy",
+        "Dates",
+        "The Jolly Boys' Outing",
+        "Rodney Come Home",
+        "Miami Twice: The American Dream (1)",
+        "Miami Twice: Oh to Be in England (2)",
+        "Mother Nature's Son",
+        "Fatal Extraction",
+        "Heroes and Villains",
+        "Modern Men",
+        "Time on Our Hands",
+        "If They Could See Us Now",
+        "Strangers on the Shore",
+        "Sleepless in Peckham"
+      ]
     },
     {
       "name": "The Vicar of Dibley",
-      "year": 1994
+      "year": 1994,
+      "episodes": [
+        "The Christmas Lunch Incident",
+        "Engagement",
+        "Autumn",
+        "Winter",
+        "Spring",
+        "Summer",
+        "Christmas Specials 2004: Merry Christmas",
+        "Christmas Specials 2004: Happy New Year",
+        "Christmas Specials 2006: The Handsome Stranger",
+        "Christmas Specials 2006: The Vicar in White"
+      ]
     },
     {
       "name": "Gavin & Stacey",
-      "year": 2007
+      "year": 2007,
+      "episodes": [
+        "Christmas Special 2008"
+      ],
+      "extra": [
+        {
+          "title": "Christmas Special 2019",
+          "season": 0,
+          "episode": 6,
+          "released": "2019-12-25"
+        },
+        {
+          "title": "The Finale",
+          "season": 0,
+          "episode": 17,
+          "released": "2024-12-25"
+        }
+      ]
     },
     {
       "name": "The Morecambe & Wise Show",
-      "year": 1968
+      "year": 1968,
+      "episodes": [
+        "Christmas Show (1969)",
+        "Christmas Show (1970)",
+        "Christmas Show (1971)",
+        "Christmas Show (1972)",
+        "Christmas Show (1973)",
+        "Christmas Show (1975)",
+        "Christmas Show (1976)",
+        "Eric & Ernie's Christmas Show 1977"
+      ]
     },
     {
       "name": "Father Ted",
-      "year": 1995
+      "year": 1995,
+      "episodes": [
+        "A Christmassy Ted"
+      ]
     },
     {
       "name": "Outnumbered",
-      "year": 2007
+      "year": 2007,
+      "episodes": [
+        "The Robbers (Christmas Special 2009)",
+        "The Broken Santa (Christmas Special 2011)",
+        "The Sick Party (Christmas Special 2012)",
+        "Christmas Special 2016",
+        "Christmas Special 2024"
+      ]
     },
     {
       "name": "Miranda",
-      "year": 2009
+      "year": 2009,
+      "episodes": [
+        "The Perfect Christmas",
+        "I Do, But to Who?",
+        "The Final Curtain"
+      ]
     },
     {
       "name": "Call the Midwife",
-      "year": 2012
+      "year": 2012,
+      "episodes": [
+        "Christmas Special 2012",
+        "Christmas Special 2013",
+        "Christmas Special 2014",
+        "Christmas Special 2015",
+        "Christmas Special 2016",
+        "Christmas Special 2017",
+        "Christmas Special 2018",
+        "Christmas Special 2019",
+        "Christmas Special 2020",
+        "Christmas Special 2021",
+        "Christmas Special 2022",
+        "Christmas Special 2023",
+        "Christmas Special 2024 (1)",
+        "Christmas Special 2024 (2)",
+        "Christmas Special 2025 (1)",
+        "Christmas Special 2025 (2)"
+      ]
     },
     {
       "name": "Downton Abbey",
-      "year": 2010
+      "year": 2010,
+      "episodes": [
+        "Christmas at Downton Abbey",
+        "A Journey to the Highlands",
+        "The London Season",
+        "A Moorland Holiday",
+        "The Finale"
+      ]
     },
     {
       "name": "Ghosts",
-      "year": 2019
+      "year": 2019,
+      "episodes": [
+        "The Ghost of Christmas",
+        "He Came!",
+        "It's Behind You",
+        "A Christmas Gift"
+      ]
     },
     {
       "name": "Not Going Out",
-      "year": 2006
+      "year": 2006,
+      "episodes": [
+        "Murder at Christmas",
+        "Absent Father Christmas",
+        "The House",
+        "Christmas Special",
+        "Christmas Shopping",
+        "The True Meaning of Christmas",
+        "Ding Dong Merrily on Live",
+        "Driving Home for Christmas",
+        "Resolutions",
+        "Panto",
+        "Wilfred"
+      ]
     }
   ],
   "films": [
