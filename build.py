@@ -3,7 +3,7 @@ Run by GitHub Actions; writes manifest.json, catalog/ and meta/."""
 import json, os, re, time, urllib.parse, urllib.request
 
 BASE = "https://v3-cinemeta.strem.io"
-FESTIVE = re.compile(r"christmas|xmas|noel|nativity|santa", re.I)
+FESTIVE = re.compile(r"christmas|xmas|noel|nativity|santa|new year|hogmanay|festive|yule|auld lang", re.I)
 
 def get(path):
     url = BASE + path
@@ -60,7 +60,7 @@ def festive(v):
     d = (v.get("released") or v.get("firstAired") or "")[:10]
     if len(d) == 10:
         mo, day = int(d[5:7]), int(d[8:10])
-        return (mo == 12 and day >= 20) or (mo == 1 and day == 1)
+        return (mo == 12 and day >= 18) or (mo == 1 and day <= 3)
     return False
 
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
