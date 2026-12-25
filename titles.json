@@ -257,19 +257,38 @@
     },
     {
       "name": "Peep Show",
-      "year": 2003
+      "year": 2003,
+      "episodes": [
+        "Seasonal Beatings",
+        "New Year's Eve"
+      ]
     },
     {
       "name": "Inside No. 9",
-      "year": 2014
+      "year": 2014,
+      "episodes": [
+        "The Devil of Christmas",
+        "Love's Great Adventure",
+        "The Bones of St Nicholas"
+      ]
     },
     {
       "name": "The League of Gentlemen",
-      "year": 1999
+      "year": 1999,
+      "episodes": [
+        "Christmas Special"
+      ]
     },
     {
       "name": "Bottom",
-      "year": 1991
+      "year": 1991,
+      "episodes": [
+        "Holy"
+      ]
+    },
+    {
+      "name": "Carry On Christmas Specials",
+      "year": 1969
     }
   ],
   "films": [
