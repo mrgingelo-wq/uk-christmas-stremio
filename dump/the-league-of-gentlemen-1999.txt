@@ -1,0 +1,22 @@
+S1E1|1999-01-11|Welcome to Royston Vasey|tt0184135:1:1
+S1E2|1999-01-18|The Road to Royston Vasey|tt0184135:1:2
+S1E3|1999-01-25|Nightmare in Royston Vasey|tt0184135:1:3
+S1E4|1999-02-01|The Beast of Royston Vasey|tt0184135:1:4
+S1E5|1999-02-08|Love Comes to Royston Vasey|tt0184135:1:5
+S1E6|1999-02-15|Escape From Royston Vasey|tt0184135:1:6
+S2E1|2000-01-14|Destination: Royston Vasey|tt0184135:2:1
+S2E2|2000-01-21|Lust for Royston Vasey|tt0184135:2:2
+S2E3|2000-01-28|A Plague on Royston Vasey|tt0184135:2:3
+S2E4|2000-02-04|Death in Royston Vasey|tt0184135:2:4
+S2E5|2000-02-11|Anarchy in Royston Vasey|tt0184135:2:5
+S2E6|2000-02-18|Royston Vasey and the Monster from Hell|tt0184135:2:6
+S0E1|2000-12-27|Christmas Special|tt0184135:0:1
+S0E2|2001-11-19|Live at Drury Lane|tt0184135:0:2
+S3E1|2002-09-26|The Lesbian and the Monkey|tt0184135:3:1
+S3E2|2002-09-26|The One-Armed Man is King|tt0184135:3:2
+S3E3|2002-10-03|Turn Again Geoff Tipps|tt0184135:3:3
+S3E4|2002-10-10|The Medusa Touch|tt0184135:3:4
+S3E5|2002-10-17|Beauty and the Beast (Or, Come into My Parlour)|tt0184135:3:5
+S3E6|2002-10-24|How The Elephant Got Its Trunk|tt0184135:3:6
+S0E3|2005-06-03|The League of Gentlemen's Apocalypse|tt0184135:0:3
+S0E4|2006-11-20|The League of Gentlemen Are Behind You|tt0184135:0:4

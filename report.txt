@@ -14,6 +14,10 @@ OK Downton Abbey tt1606375: 5 specials -> S0E2 Christmas at Downton Abbey (2011-
 OK Ghosts tt8594324: 4 specials -> S0E8 The Ghost of Christmas (2020-12-23); S0E10 He Came! (2021-12-23); S0E13 It's Behind You (2022-12-25); S0E16 A Christmas Gift (2023-12-25)
 OK Not Going Out tt0862614: 11 specials -> S2E8 Murder at Christmas (2007-12-21); S3E8 Absent Father Christmas (2009-12-23); S0E7 The House (2013-12-24); S7E10 Christmas Special (2014-12-24); S0E8 Christmas Shopping (2015-12-24); S0E9 The True Meaning of Christmas (2017-12-24); S0E10 Ding Dong Merrily on Live (2018-12-21); S0E12 Driving Home for Christmas (2019-12-24); S0E13 Resolutions (2020-12-30); S0E14 Panto (2021-12-23); S0E15 Wilfred (2023-12-24)
 OK Mortimer & Whitehouse: Gone Fishing tt8641686: 7 specials -> S0E1 Gone Christmas Fishing: North Yorkshire (2020-12-13); S0E2 Gone Christmas Fishing: An English Salmon - River Eden & River Tyne, Northern England (2021-12-26); S0E3 Gone Christmas Fishing: Vesterålen & Lofoten Islands, Norway (2022-12-24); S0E4 Gone Hogmanay Fishing: Scotland (2023-12-29); S0E5 Gone Christmas Fishing: The Lot Valley, South West France (2024-12-24); S0E6 Gone Christmas Fishing: Devon & Cornwall (2025-12-24); S0E7 Gone Christmas Fishing: North Norfolk (2026-12-24)
+OK Peep Show tt0387764: 4 specials -> S7E5 Seasonal Beatings (2010-12-24); S7E6 New Year's Eve (2010-12-29); S8E5 Chairman Mark (2012-12-23); S8E6 Quantocking II (2012-12-24)
+OK Inside No. 9 tt2674806: 4 specials -> S0E1 The Devil of Christmas (2016-12-27); S4E1 Zanzibar (2018-01-02); S8E1 The Bones of St Nicholas (2022-12-22); S0E3 The Party’s Over (2024-12-22)
+OK The League of Gentlemen tt0184135: 1 specials -> S0E1 Christmas Special (2000-12-27)
+OK Bottom tt0103376: 5 specials -> S0E2 Bottom Live: The Big Number 2 Tour (1995-01-01); S0E3 Bottom Live 3: Hooligans Island (1997-01-01); S0E4 Bottom Live 2001: An Arse Oddity (2001-01-01); S0E5 Bottom Live 2003: Weapons Grade Y-Fronts Tour  (2003-01-01); S0E6 25 Years of Mindless Violence (2004-01-01)
 OK film A Grand Day Out -> pinned tt0104361
 OK film The Wrong Trousers -> pinned tt0108598
 OK film A Close Shave -> pinned tt0112691
@@ -39,3 +43,13 @@ OK film Mary Poppins (1964) -> Mary Poppins 1964 tt0058331 [movie]
 OK film Chitty Chitty Bang Bang (1968) -> Chitty Chitty Bang Bang 1968 tt0062803 [movie]
 OK film The Wizard of Oz (1939) -> The Wizard of Oz 1939 tt0032138 [movie]
 OK film The Sound of Music (1965) -> The Sound of Music 1965 tt0059742 [movie]
+OK film The Polar Express (2004) -> The Polar Express 2004 tt0338348 [movie]
+OK film Gremlins (1984) -> Gremlins 1984 tt0087363 [movie]
+OK film Harry Potter and the Philosopher's Stone (2001) -> Harry Potter and the Sorcerer's Stone 2001 tt0241527 [movie]
+OK film Harry Potter and the Chamber of Secrets (2002) -> Harry Potter and the Chamber of Secrets 2002 tt0295297 [movie]
+OK film Harry Potter and the Prisoner of Azkaban (2004) -> Harry Potter and the Prisoner of Azkaban 2004 tt0304141 [movie]
+OK film Harry Potter and the Goblet of Fire (2005) -> Harry Potter and the Goblet of Fire 2005 tt0330373 [movie]
+OK film Harry Potter and the Order of the Phoenix (2007) -> Harry Potter and the Order of the Phoenix 2007 tt0373889 [movie]
+OK film Harry Potter and the Half-Blood Prince (2009) -> Harry Potter and the Half-Blood Prince 2009 tt0417741 [movie]
+OK film Harry Potter and the Deathly Hallows: Part 1 (2010) -> Harry Potter and the Deathly Hallows: Part 1 2010 tt0926084 [movie]
+OK film Harry Potter and the Deathly Hallows: Part 2 (2011) -> Harry Potter and the Deathly Hallows: Part 2 2011 tt1201607 [movie]

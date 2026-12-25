@@ -1,0 +1,56 @@
+S1E1|2014-02-05|Sardines|tt2674806:1:1
+S1E2|2014-02-12|A Quiet Night In|tt2674806:1:2
+S1E3|2014-02-19|Tom and Gerri|tt2674806:1:3
+S1E4|2014-02-26|Last Gasp|tt2674806:1:4
+S1E5|2014-03-05|The Understudy|tt2674806:1:5
+S1E6|2014-03-12|The Harrowing|tt2674806:1:6
+S2E1|2015-03-26|La Couchette|tt2674806:2:1
+S2E2|2015-04-02|The 12 Days of Christine|tt2674806:2:2
+S2E3|2015-04-09|The Trial of Elizabeth Gadge|tt2674806:2:3
+S2E4|2015-04-16|Cold Comfort|tt2674806:2:4
+S2E5|2015-04-23|Nana's Party|tt2674806:2:5
+S2E6|2015-04-30|Seance Time|tt2674806:2:6
+S0E1|2016-12-27|The Devil of Christmas|tt2674806:0:1
+S3E1|2017-02-21|The Bill|tt2674806:3:1
+S3E2|2017-02-28|The Riddle of the Sphinx|tt2674806:3:2
+S3E3|2017-03-07|Empty Orchestra|tt2674806:3:3
+S3E4|2017-03-14|Diddle Diddle Dumpling|tt2674806:3:4
+S3E5|2017-03-21|Private View|tt2674806:3:5
+S4E1|2018-01-02|Zanzibar|tt2674806:4:1
+S4E2|2018-01-09|Bernie Clifton's Dressing Room|tt2674806:4:2
+S4E3|2018-01-16|Once Removed|tt2674806:4:3
+S4E4|2018-01-23|To Have And To Hold|tt2674806:4:4
+S4E5|2018-01-30|And The Winner Is...|tt2674806:4:5
+S4E6|2018-02-06|Tempting Fate|tt2674806:4:6
+S0E2|2018-10-28|Live: Dead Line|tt2674806:0:2
+S5E1|2020-02-03|The Referee's A...|tt2674806:5:1
+S5E2|2020-02-10|Death Be Not Proud|tt2674806:5:2
+S5E3|2020-02-17|Love's Great Adventure|tt2674806:5:3
+S5E4|2020-02-24|Misdirection|tt2674806:5:4
+S5E5|2020-03-02|Thinking Out Loud|tt2674806:5:5
+S5E6|2020-03-09|The Stakeout|tt2674806:5:6
+S6E1|2021-05-10|Wuthering Heist|tt2674806:6:1
+S6E2|2021-05-17|Simon Says|tt2674806:6:2
+S6E3|2021-05-24|Lip Service|tt2674806:6:3
+S6E4|2021-05-31|Hurry Up and Wait|tt2674806:6:4
+S6E5|2021-06-07|How Do You Plead|tt2674806:6:5
+S6E6|2021-06-14|Last Night of the Proms|tt2674806:6:6
+S7E1|2022-04-20|Merrily, Merrily|tt2674806:7:1
+S7E2|2022-04-27|Mr King|tt2674806:7:2
+S7E3|2022-05-11|Nine Lives Kat|tt2674806:7:3
+S7E4|2022-05-18|Kid/Nap|tt2674806:7:4
+S7E5|2022-05-25|A Random Act of Kindness|tt2674806:7:5
+S7E6|2022-06-01|Wise Owl|tt2674806:7:6
+S8E1|2022-12-22|The Bones of St Nicholas|tt2674806:8:1
+S8E2|2023-04-27|Mother's Ruin|tt2674806:8:2
+S8E3|2023-05-04|Paraskevidekatriaphobia|tt2674806:8:3
+S8E4|2023-05-11|Love Is a Stranger|tt2674806:8:4
+S8E5|2023-05-18|3 by 3|tt2674806:8:5
+S8E6|2023-05-25|The Last Weekend|tt2674806:8:6
+S9E1|2024-05-08|Boo to a Goose|tt2674806:9:1
+S9E2|2024-05-15|The Trolley Problem|tt2674806:9:2
+S9E3|2024-05-22|Mulberry Close|tt2674806:9:3
+S9E4|2024-05-29|CTRL, ALT, ESC|tt2674806:9:4
+S9E5|2024-06-05|Curse of the Ninth|tt2674806:9:5
+S9E6|2024-06-12|Plodding On|tt2674806:9:6
+S0E3|2024-12-22|The Party’s Over|tt2674806:0:3
