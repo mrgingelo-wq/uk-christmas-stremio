@@ -254,6 +254,22 @@
         "Gone Christmas Fishing: Devon & Cornwall",
         "Gone Christmas Fishing: North Norfolk"
       ]
+    },
+    {
+      "name": "Peep Show",
+      "year": 2003
+    },
+    {
+      "name": "Inside No. 9",
+      "year": 2014
+    },
+    {
+      "name": "The League of Gentlemen",
+      "year": 1999
+    },
+    {
+      "name": "Bottom",
+      "year": 1991
     }
   ],
   "films": [
@@ -362,6 +378,49 @@
     {
       "name": "The Sound of Music",
       "year": 1965
+    },
+    {
+      "name": "The Polar Express",
+      "year": 2004
+    },
+    {
+      "name": "Gremlins",
+      "year": 1984
+    },
+    {
+      "name": "Harry Potter and the Philosopher's Stone",
+      "year": 2001,
+      "alts": [
+        "Harry Potter and the Sorcerer's Stone"
+      ]
+    },
+    {
+      "name": "Harry Potter and the Chamber of Secrets",
+      "year": 2002
+    },
+    {
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "year": 2004
+    },
+    {
+      "name": "Harry Potter and the Goblet of Fire",
+      "year": 2005
+    },
+    {
+      "name": "Harry Potter and the Order of the Phoenix",
+      "year": 2007
+    },
+    {
+      "name": "Harry Potter and the Half-Blood Prince",
+      "year": 2009
+    },
+    {
+      "name": "Harry Potter and the Deathly Hallows: Part 1",
+      "year": 2010
+    },
+    {
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011
     }
   ]
 }
