@@ -151,7 +151,7 @@ group_cats = []
 collection_tiles = {}
 for g in groups:
     gid = "ukxmas-" + slug(g)
-    members = [f for f in film_items if f.get("group") == g]
+    members = sorted([f for f in film_items if f.get("group") == g], key=lambda f: f.get("year") or 0)
     lines = "\n".join(f"{i+1}. {f['name']}" for i, f in enumerate(members))
     videos = []
     for i, f in enumerate(members):
