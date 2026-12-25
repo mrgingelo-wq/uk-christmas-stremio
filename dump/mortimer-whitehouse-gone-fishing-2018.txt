@@ -1,0 +1,63 @@
+S1E1|2018-06-20|The Tench - Norfolk Lakes|tt8641686:1:1
+S1E2|2018-06-27|The Barbel - Middle Wye, Herefordshire|tt8641686:1:2
+S1E3|2018-07-04|Rainbow Trout - Derbyshire Wye|tt8641686:1:3
+S1E4|2018-07-11|The Roach - River Wensum, Norfolk|tt8641686:1:4
+S1E5|2018-07-18|Sea Trout - Hampshire Avon, Dorset|tt8641686:1:5
+S1E6|2018-07-25|The Pike - River Test, Hampshire|tt8641686:1:6
+S2E1|2019-08-02|Wild Brown Trout - River Usk, South Wales|tt8641686:2:1
+S2E2|2019-08-09|The Carp - Bentley Lake, Essex|tt8641686:2:2
+S2E3|2019-08-16|Salmon - River Tay, Scotland|tt8641686:2:3
+S2E4|2019-08-23|The Perch - Upper Tamar Lake, Devon and Cornwall|tt8641686:2:4
+S2E5|2019-08-30|The Pike - Lough Erne, Northern Ireland|tt8641686:2:5
+S2E6|2019-09-06|The Grayling - River Ure, Yorkshire Dales|tt8641686:2:6
+S3E1|2020-08-23|Salmon - River Tweed, Scotland|tt8641686:3:1
+S3E2|2020-08-30|River Lea, Hertfordshire - Paul's Childhood River|tt8641686:3:2
+S3E3|2020-09-06|Pike - Broadland, Norfolk|tt8641686:3:3
+S3E4|2020-09-13|Brown Trout - River Test, Hampshire|tt8641686:3:4
+S3E5|2020-09-20|Crucian Carp - Great Somerford Lakes, Wiltshire|tt8641686:3:5
+S3E6|2020-09-27|Chub - Lower Wye, Herefordshire|tt8641686:3:6
+S0E1|2020-12-13|Gone Christmas Fishing: North Yorkshire|tt8641686:0:1
+S4E1|2021-08-29|Sea Trout - North Uist, Outer Hebrides|tt8641686:4:1
+S4E2|2021-09-05|Bream - Burghley House, Cambridgeshire|tt8641686:4:2
+S4E3|2021-09-12|The Lake District|tt8641686:4:3
+S4E4|2021-09-19|Rudd - Norfolk Broads|tt8641686:4:4
+S4E5|2021-09-26|Wild Carp - Powys, Mid Wales|tt8641686:4:5
+S4E6|2021-10-03|Zander - River Severn, Worcestershire|tt8641686:4:6
+S0E2|2021-12-26|Gone Christmas Fishing: An English Salmon - River Eden & River Tyne, Northern England|tt8641686:0:2
+S5E1|2022-09-09|Grilse - River Exe, Devon|tt8641686:5:1
+S5E2|2022-09-16|Grayling - River Dee, North Wales|tt8641686:5:2
+S5E3|2022-09-23|Ferox Trout - Loch Garry, Scottish Highlands|tt8641686:5:3
+S5E4|2022-09-30|Perch - River Thames, Berkshire|tt8641686:5:4
+S5E5|2022-10-07|Carp & Barbel - Reigate Hills, Surrey|tt8641686:5:5
+S5E6|2022-10-14|Brown Trout & Bream - Lough Corrib, Ireland|tt8641686:5:6
+S0E3|2022-12-24|Gone Christmas Fishing: Vesterålen & Lofoten Islands, Norway|tt8641686:0:3
+S6E1|2023-09-03|Chub - River Irfon, Mid Wales|tt8641686:6:1
+S6E2|2023-09-10|Pike - Dumfries and Galloway|tt8641686:6:2
+S6E3|2023-09-17|Roach - River Avon, Wiltshire|tt8641686:6:3
+S6E4|2023-09-24|Crucian Carp - Sutton Lake, Shropshire|tt8641686:6:4
+S6E5|2023-10-01|Wrasse - Burgh Island, South Devon|tt8641686:6:5
+S6E6|2023-10-08|Rainbow Trout - Derbyshire Wye|tt8641686:6:6
+S0E4|2023-12-29|Gone Hogmanay Fishing: Scotland|tt8641686:0:4
+S7E1|2024-09-22|Tench – Rocklands Mere, Norfolk|tt8641686:7:1
+S7E2|2024-09-29|Salmon – River Finn & River Mourne, The North of Ireland|tt8641686:7:2
+S7E3|2024-10-06|Brown Trout – Driffield Beck, East Yorkshire|tt8641686:7:3
+S7E4|2024-10-13|Barbel – River Trent, Nottinghamshire|tt8641686:7:4
+S7E5|2024-10-20|Bass & Sea Trout – Blakeney Point|tt8641686:7:5
+S7E6|2024-10-27|Perch – River Ouse, Bedfordshire|tt8641686:7:6
+S7E7|2024-11-03|Rudd – Thornwood Springs Fishery, Essex|tt8641686:7:7
+S7E8|2024-11-10|Grayling – River Frome, Dorset|tt8641686:7:8
+S0E5|2024-12-24|Gone Christmas Fishing: The Lot Valley, South West France|tt8641686:0:5
+S8E1|2025-10-26|Wild Brown Trout - River Itchen, Hampshire|tt8641686:8:1
+S8E2|2025-11-02|Sea Trout - Rivers Towy & Cothi, Carmarthenshire|tt8641686:8:2
+S8E3|2025-11-09|Rochdale Canal, Manchester & River Dane, Cheshire|tt8641686:8:3
+S8E4|2025-11-16|Perch - Birley Lake & River Wye, Herefordshire|tt8641686:8:4
+S8E5|2025-11-23|Carp & Tope - Ceredigion, Wales|tt8641686:8:5
+S8E6|2025-11-30|Salmon - River Findhorn, Scottish Highlands|tt8641686:8:6
+S0E6|2025-12-24|Gone Christmas Fishing: Devon & Cornwall|tt8641686:0:6
+S9E1|2026-10-25|Barbel - River Ribble, Lancashire|tt8641686:9:1
+S9E2|2026-11-01|Bream - Breckland Lakes, Norfolk|tt8641686:9:2
+S9E3|2026-11-08|Trout & Pollock - Shetland|tt8641686:9:3
+S9E4|2026-11-15|Trout - River Tees, County Durham|tt8641686:9:4
+S9E5|2026-11-22|Pike - Baronscourt Estate, County Tyrone|tt8641686:9:5
+S9E6|2026-11-29|Mullet - Beaulieu River, Hampshire|tt8641686:9:6
+S0E7|2026-12-24|Gone Christmas Fishing: North Norfolk|tt8641686:0:7
