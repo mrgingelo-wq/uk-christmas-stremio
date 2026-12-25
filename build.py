@@ -128,7 +128,7 @@ for t in titles["specials"]:
 
 for t in titles["films"]:
     if t.get("id"):
-        film_items.append({"id": t["id"], "type": "movie", "name": t["name"],
+        film_items.append({"id": t["id"], "type": "movie", "name": t["name"], "group": t.get("group"),
                            "poster": f"https://images.metahub.space/poster/small/{t['id']}/img"})
         report.append(f"OK film {t['name']} -> pinned {t['id']}"); continue
     kind = "movie"
@@ -138,11 +138,21 @@ for t in titles["films"]:
         kind = "series"
     if not m:
         report.append(f"SKIPPED film (no confident match): {t['name']} ({t['year']})"); continue
-    film_items.append({"id": m["id"], "type": kind, "name": m.get("name"), "poster": m.get("poster")})
+    film_items.append({"id": m["id"], "type": kind, "name": m.get("name"), "poster": m.get("poster"), "group": t.get("group")})
     report.append(f"OK film {t['name']} ({t['year']}) -> {m.get('name')} {m.get('releaseInfo')} {m['id']} [{kind}]")
 
-movies = [f for f in film_items if f["type"] == "movie"]
-extra_series = [f for f in film_items if f["type"] == "series"]
+groups = []
+for f in film_items:
+    if f.get("group") and f["group"] not in groups:
+        groups.append(f["group"])
+group_cats = []
+for g in groups:
+    gid = "ukxmas-" + slug(g)
+    items = [{k: v for k, v in f.items() if k != "group"} for f in film_items if f.get("group") == g]
+    write(f"catalog/movie/{gid}.json", {"metas": items})
+    group_cats.append({"type": "movie", "id": gid, "name": g})
+movies = [{k: v for k, v in f.items() if k != "group"} for f in film_items if f["type"] == "movie" and not f.get("group")]
+extra_series = [{k: v for k, v in f.items() if k != "group"} for f in film_items if f["type"] == "series" and not f.get("group")]
 
 write("catalog/series/ukxmas-specials.json", {"metas": series_items + extra_series})
 write("catalog/movie/ukxmas-films.json", {"metas": movies})
@@ -157,7 +167,7 @@ write("manifest.json", {
     "catalogs": [
         {"type": "series", "id": "ukxmas-specials", "name": "UK Christmas TV specials"},
         {"type": "movie", "id": "ukxmas-films", "name": "UK Christmas films & shorts"},
-    ],
+    ] + group_cats,
     "behaviorHints": {"configurable": False},
 })
 open("report.txt", "w").write("\n".join(report) + "\n")
