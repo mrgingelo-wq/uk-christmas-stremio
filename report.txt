@@ -22,14 +22,13 @@ OK film A Grand Day Out -> pinned tt0104361
 OK film The Wrong Trousers -> pinned tt0108598
 OK film A Close Shave -> pinned tt0112691
 OK film A Matter of Loaf and Death -> pinned tt1118511
+OK film Wallace & Gromit: The Curse of the Were-Rabbit (2005) -> Wallace & Gromit: The Curse of the Were-Rabbit 2005 tt0312004 [movie]
 OK film Wallace & Gromit: Vengeance Most Fowl (2024) -> Wallace & Gromit: Vengeance Most Fowl 2024 tt17163970 [movie]
 OK film Blackadder's Christmas Carol (1988) -> Blackadder's Christmas Carol 1988 tt0094754 [movie]
 OK film The Snowman -> pinned tt0084701
 OK film The Gruffalo (2009) -> The Gruffalo 2009 tt1461418 [movie]
 OK film Stick Man (2015) -> Stick Man 2015 tt5095510 [movie]
 OK film The Muppet Christmas Carol (1992) -> The Muppet Christmas Carol 1992 tt0104940 [movie]
-OK film Scrooge -> pinned tt0044008
-OK film It's a Wonderful Life (1946) -> It's a Wonderful Life 1946 tt0038650 [movie]
 OK film Love Actually (2003) -> Love Actually 2003 tt0314331 [movie]
 OK film The Holiday (2006) -> The Holiday 2006 tt0457939 [movie]
 OK film Elf (2003) -> Elf 2003 tt0319343 [movie]
@@ -39,10 +38,6 @@ OK film Nativity! (2009) -> Nativity! 2009 tt1242447 [movie]
 OK film Paddington (2014) -> Paddington 2014 tt1109624 [movie]
 OK film Paddington 2 (2017) -> Paddington 2 2017 tt4468740 [movie]
 OK film The Great Escape (1963) -> The Great Escape 1963 tt0057115 [movie]
-OK film Mary Poppins (1964) -> Mary Poppins 1964 tt0058331 [movie]
-OK film Chitty Chitty Bang Bang (1968) -> Chitty Chitty Bang Bang 1968 tt0062803 [movie]
-OK film The Wizard of Oz (1939) -> The Wizard of Oz 1939 tt0032138 [movie]
-OK film The Sound of Music (1965) -> The Sound of Music 1965 tt0059742 [movie]
 OK film The Polar Express (2004) -> The Polar Express 2004 tt0338348 [movie]
 OK film Gremlins (1984) -> Gremlins 1984 tt0087363 [movie]
 OK film Harry Potter and the Philosopher's Stone (2001) -> Harry Potter and the Sorcerer's Stone 2001 tt0241527 [movie]
