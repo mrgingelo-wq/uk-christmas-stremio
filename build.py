@@ -100,6 +100,8 @@ for t in titles["specials"]:
     label = full.get("name") or t["name"]
     if t["name"] == "Doctor Who":
         label = f"Doctor Who ({t['year']})"
+    if t["name"] == "The Morecambe & Wise Show":
+        label = "Morecambe & Wise (BBC)" if t["year"] == 1968 else "Morecambe & Wise (ITV)"
     if not eps:
         series_items.append({"id": m["id"], "type": "series", "name": label, "poster": m.get("poster")})
         report.append(f"NO SPECIALS FOUND, whole series used: {label} {m['id']}"); continue
