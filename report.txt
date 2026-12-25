@@ -13,23 +13,17 @@ OK Downton Abbey tt1606375: 5 specials -> S0E2 Christmas at Downton Abbey (2011-
 OK Ghosts tt8594324: 3 specials -> S0E8 The Ghost of Christmas (2020-12-23); S0E10 He Came! (2021-12-23); S0E16 A Christmas Gift (2023-12-25)
 OK Not Going Out tt0862614: 11 specials -> S2E8 Murder at Christmas (2007-12-21); S3E8 Absent Father Christmas (2009-12-23); S0E7 The House (2013-12-24); S7E10 Christmas Special (2014-12-24); S0E8 Christmas Shopping (2015-12-24); S0E9 The True Meaning of Christmas (2017-12-24); S0E10 Ding Dong Merrily on Live (2018-12-21); S0E12 Driving Home for Christmas (2019-12-24); S0E13 Resolutions (2020-12-30); S0E14 Panto (2021-12-23); S0E15 Wilfred (2023-12-24)
 OK Mrs. Brown's Boys tt1819022: 32 specials -> S1E1 The Mammy (2011-01-01); S0E2 Mammy's Ass (2011-12-25); S2E1 Mammy Pulls It Off (2011-12-31); S0E3 Mammy Christmas (2012-12-24); S0E4 The Virgin Mammy (2012-12-26); S3E1 Mammy's Spell (2013-01-01); S0E5 Buckin' Mammy (2013-12-25); S0E6 Who's a Pretty Mammy? (2013-12-30); S0E8 Mammy's Tickled Pink (2014-12-25); S0E9 Mammy's Gamble (2015-01-01); S0E10 Mammy's Christmas Punch (2015-12-25); S0E11 Mammy's Widow's Memories (2016-01-01); S0E13 Mammy's Forest (2016-12-25); S0E14 Chez Mammy (2017-01-01); S0E15 Mammy's Mummy (2017-12-25); S0E16 CSI: Mammy (2018-01-01); S0E17 Exotic Mammy (2018-12-25); S0E18 Mammy's Motel (2019-01-01); S0E19 A Wonderful Mammy (2019-12-25); S0E20 Orange Is the New Mammy (2020-01-01); S0E21 Mammy of the People (2020-12-25); S0E22 Mammy's Memories? (2021-01-01); S0E24 Mammy's Mechanical Merriment (2021-12-25); S0E25 Mammy's Mickey (2022-01-01); S0E26 Shining Mammy (2022-12-25); S0E27 Mammy's Hair Loom (2023-01-01); S0E28 Mammy’s Mare (2023-12-25); S0E30 New Year, New Mammy (2024-01-01); S0E32 Ding Dong Mammy (2024-12-25); S0E33 B&B Mammy (2025-01-01); S0E38 Mammy's Bottles (2025-12-25); S0E39 Stormin' Mammy (2026-01-01)
-SKIPPED film (no confident match): A Grand Day Out (1989)
-OK film The Wrong Trousers (1993) -> Inside 'The Wrong Trousers' 1993 tt30562052 [movie]
-SKIPPED film (no confident match): A Close Shave (1995)
-SKIPPED film (no confident match): A Matter of Loaf and Death (2008)
+OK film A Grand Day Out -> pinned tt0104361
+OK film The Wrong Trousers -> pinned tt0108598
+OK film A Close Shave -> pinned tt0112691
+OK film A Matter of Loaf and Death -> pinned tt1118511
 OK film Wallace & Gromit: Vengeance Most Fowl (2024) -> Wallace & Gromit: Vengeance Most Fowl 2024 tt17163970 [movie]
 OK film Blackadder's Christmas Carol (1988) -> Blackadder's Christmas Carol 1988 tt0094754 [movie]
-SKIPPED film (no confident match): The Snowman (1982)
-OK film The Snowman and the Snowdog (2012) -> The Art of the Snowman and the Snowdog 2012 tt3337100 [series]
-SKIPPED film (no confident match): Father Christmas (1991)
+OK film The Snowman -> pinned tt0084701
 OK film The Gruffalo (2009) -> The Gruffalo 2009 tt1461418 [movie]
-SKIPPED film (no confident match): Room on the Broom (2012)
 OK film Stick Man (2015) -> Stick Man 2015 tt5095510 [movie]
-SKIPPED film (no confident match): Zog (2018)
-SKIPPED film (no confident match): The Highway Rat (2017)
-OK film We're Going on a Bear Hunt (2016) -> We're Going on a Bear Hunt Extended Material 2017 tt6622568 [movie]
 OK film The Muppet Christmas Carol (1992) -> The Muppet Christmas Carol 1992 tt0104940 [movie]
-SKIPPED film (no confident match): Scrooge (1951)
+OK film Scrooge -> pinned tt0044008
 OK film It's a Wonderful Life (1946) -> It's a Wonderful Life 1946 tt0038650 [movie]
 OK film Love Actually (2003) -> Love Actually 2003 tt0314331 [movie]
 OK film The Holiday (2006) -> The Holiday 2006 tt0457939 [movie]
