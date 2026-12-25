@@ -130,7 +130,7 @@ for t in titles["specials"]:
 
 for t in titles["films"]:
     if t.get("id"):
-        film_items.append({"id": t["id"], "type": "movie", "name": t["name"], "group": t.get("group"),
+        film_items.append({"id": t["id"], "type": "movie", "name": t["name"], "group": t.get("group"), "year": t.get("year"),
                            "poster": f"https://images.metahub.space/poster/small/{t['id']}/img"})
         report.append(f"OK film {t['name']} -> pinned {t['id']}"); continue
     kind = "movie"
@@ -140,7 +140,7 @@ for t in titles["films"]:
         kind = "series"
     if not m:
         report.append(f"SKIPPED film (no confident match): {t['name']} ({t['year']})"); continue
-    film_items.append({"id": m["id"], "type": kind, "name": m.get("name"), "poster": m.get("poster"), "group": t.get("group")})
+    film_items.append({"id": m["id"], "type": kind, "name": m.get("name"), "poster": m.get("poster"), "group": t.get("group"), "year": t.get("year")})
     report.append(f"OK film {t['name']} ({t['year']}) -> {m.get('name')} {m.get('releaseInfo')} {m['id']} [{kind}]")
 
 groups = []
@@ -153,17 +153,26 @@ for g in groups:
     gid = "ukxmas-" + slug(g)
     members = [f for f in film_items if f.get("group") == g]
     lines = "\n".join(f"{i+1}. {f['name']}" for i, f in enumerate(members))
+    videos = []
+    for i, f in enumerate(members):
+        link = f"stremio:///detail/{f['type']}/{f['id']}/{f['id']}"
+        vid = f"{gid}-{i+1}"
+        stream = {"name": "Open film", "title": f"Go to {f['name']}", "externalUrl": link}
+        write(f"stream/series/{vid}.json", {"streams": [stream]})
+        videos.append({"id": vid, "title": f["name"], "season": 1, "episode": i + 1,
+                       "released": f"{f.get('year') or 2000}-01-01T00:00:00.000Z",
+                       "thumbnail": (f.get("poster") or "").replace("/poster/small/", "/background/medium/"),
+                       "overview": f"Tap, then 'Open film' to go to {f['name']}.",
+                       "streams": [stream]})
     meta = {
-        "id": gid, "type": "movie", "name": f"{g} collection",
+        "id": gid, "type": "series", "name": f"{g} collection",
         "poster": members[0].get("poster"),
-        "background": members[0].get("poster", "").replace("/poster/small/", "/background/medium/"),
-        "description": f"Tap a film below to open it.\n\n{lines}",
-        "links": [{"name": f["name"], "category": "Films in this collection",
-                   "url": f"stremio:///detail/{f['type']}/{f['id']}/{f['id']}"} for f in members],
-        "behaviorHints": {"defaultVideoId": None},
+        "background": (members[0].get("poster") or "").replace("/poster/small/", "/background/medium/"),
+        "description": f"{len(members)} films. Tap one, then 'Open film' to go to its page.",
+        "videos": videos,
     }
-    write(f"meta/movie/{gid}.json", {"meta": meta})
-    collection_tiles[g] = {"id": gid, "type": "movie", "name": meta["name"], "poster": meta["poster"]}
+    write(f"meta/series/{gid}.json", {"meta": meta})
+    collection_tiles[g] = {"id": gid, "type": "series", "name": meta["name"], "poster": meta["poster"]}
 movies = []
 for f in film_items:
     if f["type"] != "movie":
@@ -183,7 +192,7 @@ write("manifest.json", {
     "version": "1.0." + time.strftime("%Y%m%d%H%M"),
     "name": "UK Christmas Telly",
     "description": "Classic British Christmas TV specials, Wallace & Gromit, The Snowman and the films the family gathers round for.",
-    "resources": ["catalog", {"name": "meta", "types": ["series", "movie"], "idPrefixes": ["ukxmas-"]}],
+    "resources": ["catalog", {"name": "meta", "types": ["series", "movie"], "idPrefixes": ["ukxmas-"]}, {"name": "stream", "types": ["series"], "idPrefixes": ["ukxmas-"]}],
     "types": ["series", "movie"],
     "idPrefixes": ["ukxmas-"],
     "catalogs": [
