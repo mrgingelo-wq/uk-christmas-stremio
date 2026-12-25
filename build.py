@@ -47,7 +47,7 @@ def search(kind, name, year, alts=(), strict=False):
                 return m
     return None
 
-JUNK = re.compile(r"blooper|outtake|behind|interview|q&a|bfi|proms|making of|tribute|text santa|comic relief|bafta|connections|fundrais|moments|extended", re.I)
+JUNK = re.compile(r"doctor who extra|best of|farewell to|compilation|comedy classic|classics|lost tapes|story of|world of|unintelligent design|new kind of hero|ghost story for christmas|rover advert|lockdown|blooper|outtake|behind|interview|q&a|bfi|proms|making of|tribute|text santa|comic relief|bafta|connections|fundrais|moments|extended", re.I)
 
 def festive(v):
     title = v.get("name") or v.get("title") or ""
