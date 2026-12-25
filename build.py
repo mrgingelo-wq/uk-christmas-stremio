@@ -109,6 +109,10 @@ for t in titles["specials"]:
                   "; ".join(f"S{v['season']}E{v['episode']} {v['title']} ({(v['released'] or '')[:10]})" for v in videos))
 
 for t in titles["films"]:
+    if t.get("id"):
+        film_items.append({"id": t["id"], "type": "movie", "name": t["name"],
+                           "poster": f"https://images.metahub.space/poster/small/{t['id']}/img"})
+        report.append(f"OK film {t['name']} -> pinned {t['id']}"); continue
     kind = "movie"
     m = search("movie", t["name"], t["year"], t.get("alts", []), strict=True)
     if not m:

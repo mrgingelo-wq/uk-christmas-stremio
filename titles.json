@@ -65,34 +65,22 @@
     {
       "name": "A Grand Day Out",
       "year": 1989,
-      "alts": [
-        "Wallace & Gromit: A Grand Day Out",
-        "A Grand Day Out with Wallace and Gromit"
-      ]
+      "id": "tt0104361"
     },
     {
       "name": "The Wrong Trousers",
       "year": 1993,
-      "alts": [
-        "Wallace & Gromit: The Wrong Trousers",
-        "Wallace & Gromit in The Wrong Trousers"
-      ]
+      "id": "tt0108598"
     },
     {
       "name": "A Close Shave",
       "year": 1995,
-      "alts": [
-        "Wallace & Gromit: A Close Shave",
-        "Wallace & Gromit in A Close Shave"
-      ]
+      "id": "tt0112691"
     },
     {
       "name": "A Matter of Loaf and Death",
       "year": 2008,
-      "alts": [
-        "Wallace & Gromit: A Matter of Loaf and Death",
-        "Wallace & Gromit in A Matter of Loaf and Death"
-      ]
+      "id": "tt1118511"
     },
     {
       "name": "Wallace & Gromit: Vengeance Most Fowl",
@@ -105,59 +93,15 @@
     {
       "name": "The Snowman",
       "year": 1982,
-      "alts": [
-        "The Snowman"
-      ]
-    },
-    {
-      "name": "The Snowman and the Snowdog",
-      "year": 2012,
-      "alts": [
-        "The Snowman and The Snowdog"
-      ]
-    },
-    {
-      "name": "Father Christmas",
-      "year": 1991,
-      "alts": [
-        "Father Christmas"
-      ]
+      "id": "tt0084701"
     },
     {
       "name": "The Gruffalo",
       "year": 2009
     },
     {
-      "name": "Room on the Broom",
-      "year": 2012,
-      "alts": [
-        "Room on the Broom"
-      ]
-    },
-    {
       "name": "Stick Man",
       "year": 2015
-    },
-    {
-      "name": "Zog",
-      "year": 2018,
-      "alts": [
-        "Zog"
-      ]
-    },
-    {
-      "name": "The Highway Rat",
-      "year": 2017,
-      "alts": [
-        "The Highway Rat"
-      ]
-    },
-    {
-      "name": "We're Going on a Bear Hunt",
-      "year": 2016,
-      "alts": [
-        "We're Going on a Bear Hunt"
-      ]
     },
     {
       "name": "The Muppet Christmas Carol",
@@ -165,7 +109,8 @@
     },
     {
       "name": "Scrooge",
-      "year": 1951
+      "year": 1951,
+      "id": "tt0044008"
     },
     {
       "name": "It's a Wonderful Life",
