@@ -144,7 +144,15 @@
     },
     {
       "name": "The Morecambe & Wise Show",
-      "year": 1978
+      "year": 1978,
+      "episodes": [
+        "Eric & Ernie's Christmas Show",
+        "Christmas With Eric & Ernie",
+        "Christmas With Morecambe & Wise 1980",
+        "Christmas Show 1981",
+        "Eric & Ernie's Xmas Show 1982",
+        "Eric & Ernie's Xmas Show 1983"
+      ]
     },
     {
       "name": "Father Ted",
@@ -169,6 +177,7 @@
       "year": 2009,
       "episodes": [
         "The Perfect Christmas",
+        "It Was Panning",
         "I Do, But to Who?",
         "The Final Curtain"
       ]
