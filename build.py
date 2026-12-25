@@ -66,6 +66,8 @@ def festive(v):
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 def write(path, data):
+    if isinstance(data, dict) and (path.startswith("catalog/") or path.startswith("meta/")):
+        data = {**data, "cacheMaxAge": 300, "staleRevalidate": 300}
     if os.path.dirname(path): os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as f:
         json.dump(data, f, ensure_ascii=False)
