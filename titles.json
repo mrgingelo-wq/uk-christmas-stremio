@@ -231,7 +231,16 @@
     },
     {
       "name": "Mortimer & Whitehouse: Gone Fishing",
-      "year": 2018
+      "year": 2018,
+      "episodes": [
+        "Gone Christmas Fishing: North Yorkshire",
+        "Gone Christmas Fishing: An English Salmon - River Eden & River Tyne, Northern England",
+        "Gone Christmas Fishing: Vesterålen & Lofoten Islands, Norway",
+        "Gone Hogmanay Fishing: Scotland",
+        "Gone Christmas Fishing: The Lot Valley, South West France",
+        "Gone Christmas Fishing: Devon & Cornwall",
+        "Gone Christmas Fishing: North Norfolk"
+      ]
     }
   ],
   "films": [
