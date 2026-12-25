@@ -17,22 +17,44 @@ def get(path):
             time.sleep(2 + attempt * 2)
     return {}
 
-def search(kind, name, year):
-    q = urllib.parse.quote(name)
-    metas = get(f"/catalog/{kind}/top/search={q}.json").get("metas", [])
-    def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower().replace("&", "and"))
-    for m in metas:
-        if str(m.get("releaseInfo", "")).startswith(str(year)) and norm(m.get("name")) == norm(name):
-            return m
-    for m in metas:
-        if str(m.get("releaseInfo", "")).startswith(str(year)):
-            return m
-    for m in metas:
-        if norm(m.get("name")) == norm(name):
-            return m
-    return metas[0] if metas else None
+def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower().replace("&", "and"))
+
+def year_of(m):
+    y = re.match(r"\d{4}", str(m.get("releaseInfo") or m.get("year") or ""))
+    return int(y.group()) if y else None
+
+def search(kind, name, year, alts=(), strict=False):
+    names = [name] + list(alts)
+    best = None
+    for n in names:
+        metas = get(f"/catalog/{kind}/top/search={urllib.parse.quote(n)}.json").get("metas", [])
+        for m in metas:
+            y, mn = year_of(m), norm(m.get("name"))
+            yr_ok = y is not None and abs(y - year) <= 1
+            nm_ok = any(norm(x) and (norm(x) in mn or mn in norm(x)) for x in names) and len(mn) > 2
+            if yr_ok and nm_ok:
+                if norm(m.get("name")) in [norm(x) for x in names] and y == year:
+                    return m
+                best = best or m
+        if best:
+            return best
+    if strict:
+        return None
+    for n in names:
+        metas = get(f"/catalog/{kind}/top/search={urllib.parse.quote(n)}.json").get("metas", [])
+        for m in metas:
+            if year_of(m) == year:
+                return m
+    return None
+
+JUNK = re.compile(r"blooper|outtake|behind|interview|q&a|bfi|proms|making of|tribute|text santa|comic relief|bafta|connections|fundrais|moments|extended", re.I)
 
 def festive(v):
+    title = v.get("name") or v.get("title") or ""
+    if JUNK.search(title):
+        return False
+    if (v.get("released") or "").startswith("1970-01-01"):
+        return False
     if FESTIVE.search(v.get("name") or v.get("title") or ""):
         return True
     d = (v.get("released") or v.get("firstAired") or "")[:10]
@@ -87,14 +109,13 @@ for t in titles["specials"]:
                   "; ".join(f"S{v['season']}E{v['episode']} {v['title']} ({(v['released'] or '')[:10]})" for v in videos))
 
 for t in titles["films"]:
-    m = search("movie", t["name"], t["year"])
+    kind = "movie"
+    m = search("movie", t["name"], t["year"], t.get("alts", []), strict=True)
     if not m:
-        m = search("series", t["name"], t["year"])
+        m = search("series", t["name"], t["year"], t.get("alts", []), strict=True)
         kind = "series"
-    else:
-        kind = "movie"
     if not m:
-        report.append(f"NOT FOUND film: {t['name']} ({t['year']})"); continue
+        report.append(f"SKIPPED film (no confident match): {t['name']} ({t['year']})"); continue
     film_items.append({"id": m["id"], "type": kind, "name": m.get("name"), "poster": m.get("poster")})
     report.append(f"OK film {t['name']} ({t['year']}) -> {m.get('name')} {m.get('releaseInfo')} {m['id']} [{kind}]")
 
