@@ -79,6 +79,10 @@ for t in titles["specials"]:
     if not m:
         report.append(f"NOT FOUND series: {t['name']} ({t['year']})"); continue
     full = get(f"/meta/series/{m['id']}.json").get("meta", {})
+    os.makedirs("dump", exist_ok=True)
+    with open(f"dump/{slug(t['name'])}-{t['year']}.txt", "w") as df:
+        for v in sorted(full.get("videos", []), key=lambda v: (v.get("released") or "")):
+            df.write(f"S{v.get('season')}E{v.get('episode') or v.get('number')}|{(v.get('released') or '')[:10]}|{v.get('name') or v.get('title')}|{v.get('id')}\n")
     eps = [v for v in full.get("videos", []) if festive(v)]
     eps.sort(key=lambda v: (v.get("released") or ""))
     label = full.get("name") or t["name"]
