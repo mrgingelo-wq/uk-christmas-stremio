@@ -146,12 +146,32 @@ for f in film_items:
     if f.get("group") and f["group"] not in groups:
         groups.append(f["group"])
 group_cats = []
+collection_tiles = {}
 for g in groups:
     gid = "ukxmas-" + slug(g)
-    items = [{k: v for k, v in f.items() if k != "group"} for f in film_items if f.get("group") == g]
-    write(f"catalog/movie/{gid}.json", {"metas": items})
-    group_cats.append({"type": "movie", "id": gid, "name": g})
-movies = [{k: v for k, v in f.items() if k != "group"} for f in film_items if f["type"] == "movie" and not f.get("group")]
+    members = [f for f in film_items if f.get("group") == g]
+    lines = "\n".join(f"{i+1}. {f['name']}" for i, f in enumerate(members))
+    meta = {
+        "id": gid, "type": "movie", "name": f"{g} collection",
+        "poster": members[0].get("poster"),
+        "background": members[0].get("poster", "").replace("/poster/small/", "/background/medium/"),
+        "description": f"Tap a film below to open it.\n\n{lines}",
+        "links": [{"name": f["name"], "category": "Films in this collection",
+                   "url": f"stremio:///detail/{f['type']}/{f['id']}/{f['id']}"} for f in members],
+        "behaviorHints": {"defaultVideoId": None},
+    }
+    write(f"meta/movie/{gid}.json", {"meta": meta})
+    collection_tiles[g] = {"id": gid, "type": "movie", "name": meta["name"], "poster": meta["poster"]}
+movies = []
+for f in film_items:
+    if f["type"] != "movie":
+        continue
+    if f.get("group"):
+        tile = collection_tiles.pop(f["group"], None)
+        if tile:
+            movies.append(tile)
+    else:
+        movies.append({k: v for k, v in f.items() if k != "group"})
 extra_series = [{k: v for k, v in f.items() if k != "group"} for f in film_items if f["type"] == "series" and not f.get("group")]
 
 write("catalog/series/ukxmas-specials.json", {"metas": series_items + extra_series})
@@ -161,7 +181,7 @@ write("manifest.json", {
     "version": "1.0." + time.strftime("%Y%m%d%H%M"),
     "name": "UK Christmas Telly",
     "description": "Classic British Christmas TV specials, Wallace & Gromit, The Snowman and the films the family gathers round for.",
-    "resources": ["catalog", {"name": "meta", "types": ["series"], "idPrefixes": ["ukxmas-"]}],
+    "resources": ["catalog", {"name": "meta", "types": ["series", "movie"], "idPrefixes": ["ukxmas-"]}],
     "types": ["series", "movie"],
     "idPrefixes": ["ukxmas-"],
     "catalogs": [
