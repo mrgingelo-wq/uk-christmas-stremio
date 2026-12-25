@@ -44,7 +44,7 @@ def festive(v):
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 def write(path, data):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
+    if os.path.dirname(path): os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as f:
         json.dump(data, f, ensure_ascii=False)
 
